@@ -107,3 +107,9 @@ The earlier version of the program had several problems, fixed now:
 
 - [sentiment-analysis-of-tweets-in-Turkish](https://github.com/sercankulcu/sentiment-analysis-of-tweets-in-Turkish):
   a sentiment analysis framework for Turkish tweets built on Weka models, with a web interface.
+
+## License
+
+The program, data and models in this repository are released under the [MIT License](LICENSE).
+The bundled libraries keep their own licenses: Weka (`lib/weka.jar`) is GPL, and LIBSVM
+(`lib/libsvm.jar`) is under the BSD-style LIBSVM license.

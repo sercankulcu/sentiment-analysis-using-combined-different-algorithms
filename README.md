@@ -87,6 +87,11 @@ well they fit their training data rather than how they generalize. The first exp
 separate tweets, is the fairer test: there the vote is about as accurate as the best single model,
 and all models find negative tweets much more reliably than positive ones.
 
+## History
+
+Written as a course assignment during my Ph.D. studies in Computer Engineering at TOBB ETU
+(TOBB University of Economics and Technology, 2014-2017).
+
 ## Changes in December 2026
 
 The earlier version of the program had several problems, fixed now:
